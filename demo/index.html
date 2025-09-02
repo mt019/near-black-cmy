@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>near-black-cmy demo</title>
+<style>
+  body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 2rem;}
+  .blk{color: rgb(0,0,0)}
+  .near{color: rgb(12,12,12)}
+  .border{border: 2px solid rgb(8,8,8); padding: 8px; margin: 8px 0;}
+  svg{width: 200px; height: 80px; display:block; margin: 8px 0;}
+</style>
+<h1>near-black-cmy demo</h1>
+<p class="blk">這行是純黑文字 rgb(0,0,0)</p>
+<p class="near">這行是近黑文字 rgb(12,12,12)</p>
+<div class="border">這個盒子的邊框是近黑</div>
+<svg viewBox="0 0 200 80">
+  <rect x="10" y="10" width="180" height="60" fill="rgb(6,6,6)" stroke="rgb(10,10,10)" stroke-width="4"/>
+</svg>
+<p>開啟 Tampermonkey 腳本或點書籤後，以上元素應被改為深彩色。</p>

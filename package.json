@@ -1,0 +1,11 @@
+{
+  "name": "near-black-cmy",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Replace near-black CSS colors with deep CMY-derived colors to avoid K-ink nozzles.",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "build:bookmarklet": "node scripts/build-bookmarklet.mjs"
+  }
+}
